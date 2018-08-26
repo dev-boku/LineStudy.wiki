@@ -1,1 +1,1 @@
-Welcome to the LineStudy wiki!
+* [박진현](https://github.com/BokDaHoon/LineStudy/wiki/%EB%B0%95%EC%A7%84%ED%98%84)
